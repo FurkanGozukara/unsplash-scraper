@@ -1,3 +1,65 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# Unsplash Image Downloader: Bulk Search and Save Photos With Node.js
+
+**A command line tool and small REST API that searches Unsplash and downloads the photos in bulk, with filters for size, orientation, order and number of images.**
+
+<a href="https://www.patreon.com/c/SECourses"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="SECourses on Patreon"></a>
+<a href="https://furkangozukara.com/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/@SECourses"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **SECourses keeps this copy for its Patreon members.** Our own 1-click installers, apps and updates are on Patreon: **[SECourses on Patreon](https://www.patreon.com/c/SECourses)**
+>
+> Questions? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [0xgani/unsplash-scraper](https://github.com/0xgani/unsplash-scraper)
+
+This Node.js program searches Unsplash for one or more words and saves the pictures in a `downloads` folder. You can answer its questions in the terminal, or set the answers in `cli.config.json` and list the search words in `search.txt`. It also has a local REST API that returns search results as JSON.
+
+The tool was written by a community developer. SECourses keeps this copy for its Patreon members and updated the search filter and the setup notes in 2023.
+
+If you collect photos for AI training, the next step is cleaning and cropping them. The [Ultimate Image Processing App](https://www.patreon.com/posts/120352012) does that in batches, and SECourses also has ready [class image datasets](https://www.patreon.com/posts/87700469) of real photos.
+
+## 📖 Guides on furkangozukara.com
+
+- [Captioning, Dataset and Image Processing Tools](https://furkangozukara.com/topics/dataset-tools/): Prepare training data and process images: JoyCaption and Qwen VL captioners, caption editor, batch cropping and resizing, similarity sorting, duplicate finder and class image datasets.
+- [Image Captioning for LoRA Training: Qwen3-VL vs JoyCaption](https://furkangozukara.com/guides/image-captioning-for-lora-training/): When a trigger word beat captions in our trainings, a CPU-tested free batch captioner, Qwen3-VL vs JoyCaption captions side by side, and Ideogram 4 JSON.
+- [LoRA and Fine-Tuning Training: Kohya, Musubi Tuner, OneTrainer, AI Toolkit](https://furkangozukara.com/topics/lora-training/): Train your own LoRAs and full checkpoints (FLUX, Qwen Image, Wan, SDXL, SD 1.5): 1-click trainer installers, the best configs, full tutorials and our training research.
+
+## 🧩 Related SECourses apps and posts
+
+- **[Ultimate Image Processing App: 1-Click Batch Cropping, SAM 3.1 Masking](https://www.patreon.com/posts/120352012)**: Ultimate Image Processing Premium turns raw photo folders into training-ready datasets with nine tools, from SAM 3.1 cropping to duplicate removal. ([guide](https://furkangozukara.com/apps/ultimate-image-processing-app-1-click-batch-cropping-sam-3-1-masking/))
+- **[Stable Diffusion Regularization Images: 4K Man & Woman Class Dataset](https://www.patreon.com/posts/87700469)**: Stable Diffusion regularization images: 5200 hand-checked real man and 5200 woman photos, cropped and sorted by face quality for SDXL and SD training. ([guide](https://furkangozukara.com/apps/stable-diffusion-regularization-images-4k-man-woman-class-dataset/))
+- **[Man Class Images Dataset: 2700 Real 4K Photos + Auto Cropping Script](https://www.patreon.com/posts/84053021)**: 2700 real 4K man class images for DreamBooth, LoRA or fine-tuning regularization, with an auto cropping script that crops the person to set aspect ratios. ([guide](https://furkangozukara.com/apps/man-class-images-dataset-2700-real-4k-photos-auto-cropping-script/))
+- **[Ultimate Image Captioner Pro: Qwen3 VL & JoyCaption JSON Captioning](https://www.patreon.com/posts/162527725)**: Ultimate Image Captioner Pro writes JSON and text captions with Qwen3 VL 8B Instruct and Joy Caption models for Ideogram 4 JSON prompting and training. ([guide](https://furkangozukara.com/apps/ultimate-image-captioner-pro-qwen3-vl-joycaption-json-captioning/))
+
+## ❓ Questions and answers
+
+**How do I download many Unsplash images at once?**
+
+Install Node.js 18, run `npm install`, `npm run build` and `npm run start`, then type a search word and the number of images.
+
+**Can it search for several words in one run?**
+
+Yes. Write one search word per line in `search.txt`.
+
+**Does it skip duplicate photos?**
+
+Yes. The downloader leaves out images that it has already found in the same job.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+<!-- SECOURSES:END -->
+
 # Unsplash website scraper
 
 **Requirements** 
